@@ -1,0 +1,7 @@
+/* 设置自我介绍的样式：蓝色、16px、宋体、加粗 */
+.intro {
+    color: blue;
+    font-size: 16px;
+    font-family: "SimSun", serif; /* SimSun 是宋体的英文名称 */
+    font-weight: bold;
+}
